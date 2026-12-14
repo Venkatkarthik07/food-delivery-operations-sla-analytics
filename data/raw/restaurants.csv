@@ -1,0 +1,81 @@
+restaurant_id,restaurant_name,city,zone,cuisine_type,target_prep_mins
+REST-001,Andheri Kitchen #1,Mumbai,Andheri,North Indian,22
+REST-002,Andheri Kitchen #2,Mumbai,Andheri,Fast Food,16
+REST-003,Andheri Kitchen #3,Mumbai,Andheri,Chinese,22
+REST-004,Andheri Kitchen #4,Mumbai,Andheri,North Indian,18
+REST-005,Andheri Kitchen #5,Mumbai,Andheri,Biryani,14
+REST-006,Bandra Kitchen #6,Mumbai,Bandra,Fast Food,22
+REST-007,Bandra Kitchen #7,Mumbai,Bandra,South Indian,22
+REST-008,Bandra Kitchen #8,Mumbai,Bandra,South Indian,22
+REST-009,Bandra Kitchen #9,Mumbai,Bandra,Fast Food,14
+REST-010,Bandra Kitchen #10,Mumbai,Bandra,Pizza,16
+REST-011,Lower Parel Kitchen #11,Mumbai,Lower Parel,Fast Food,16
+REST-012,Lower Parel Kitchen #12,Mumbai,Lower Parel,Biryani,22
+REST-013,Lower Parel Kitchen #13,Mumbai,Lower Parel,South Indian,18
+REST-014,Lower Parel Kitchen #14,Mumbai,Lower Parel,Chinese,22
+REST-015,Lower Parel Kitchen #15,Mumbai,Lower Parel,Fast Food,16
+REST-016,Powai Kitchen #16,Mumbai,Powai,Chinese,14
+REST-017,Powai Kitchen #17,Mumbai,Powai,North Indian,18
+REST-018,Powai Kitchen #18,Mumbai,Powai,Pizza,14
+REST-019,Powai Kitchen #19,Mumbai,Powai,Pizza,22
+REST-020,Powai Kitchen #20,Mumbai,Powai,Biryani,18
+REST-021,Koramangala Kitchen #21,Bengaluru,Koramangala,North Indian,22
+REST-022,Koramangala Kitchen #22,Bengaluru,Koramangala,South Indian,16
+REST-023,Koramangala Kitchen #23,Bengaluru,Koramangala,North Indian,22
+REST-024,Koramangala Kitchen #24,Bengaluru,Koramangala,Chinese,22
+REST-025,Koramangala Kitchen #25,Bengaluru,Koramangala,South Indian,22
+REST-026,Indiranagar Kitchen #26,Bengaluru,Indiranagar,South Indian,14
+REST-027,Indiranagar Kitchen #27,Bengaluru,Indiranagar,Chinese,16
+REST-028,Indiranagar Kitchen #28,Bengaluru,Indiranagar,Chinese,14
+REST-029,Indiranagar Kitchen #29,Bengaluru,Indiranagar,Fast Food,14
+REST-030,Indiranagar Kitchen #30,Bengaluru,Indiranagar,South Indian,18
+REST-031,Whitefield Kitchen #31,Bengaluru,Whitefield,Pizza,18
+REST-032,Whitefield Kitchen #32,Bengaluru,Whitefield,Chinese,22
+REST-033,Whitefield Kitchen #33,Bengaluru,Whitefield,Chinese,16
+REST-034,Whitefield Kitchen #34,Bengaluru,Whitefield,Pizza,16
+REST-035,Whitefield Kitchen #35,Bengaluru,Whitefield,North Indian,16
+REST-036,HSR Layout Kitchen #36,Bengaluru,HSR Layout,South Indian,14
+REST-037,HSR Layout Kitchen #37,Bengaluru,HSR Layout,Chinese,14
+REST-038,HSR Layout Kitchen #38,Bengaluru,HSR Layout,South Indian,16
+REST-039,HSR Layout Kitchen #39,Bengaluru,HSR Layout,Biryani,14
+REST-040,HSR Layout Kitchen #40,Bengaluru,HSR Layout,Fast Food,18
+REST-041,Madhapur Kitchen #41,Hyderabad,Madhapur,Pizza,16
+REST-042,Madhapur Kitchen #42,Hyderabad,Madhapur,North Indian,22
+REST-043,Madhapur Kitchen #43,Hyderabad,Madhapur,Fast Food,18
+REST-044,Madhapur Kitchen #44,Hyderabad,Madhapur,North Indian,16
+REST-045,Madhapur Kitchen #45,Hyderabad,Madhapur,South Indian,22
+REST-046,Banjara Hills Kitchen #46,Hyderabad,Banjara Hills,Chinese,22
+REST-047,Banjara Hills Kitchen #47,Hyderabad,Banjara Hills,Pizza,16
+REST-048,Banjara Hills Kitchen #48,Hyderabad,Banjara Hills,Pizza,16
+REST-049,Banjara Hills Kitchen #49,Hyderabad,Banjara Hills,Biryani,18
+REST-050,Banjara Hills Kitchen #50,Hyderabad,Banjara Hills,Fast Food,14
+REST-051,Gachibowli Kitchen #51,Hyderabad,Gachibowli,South Indian,14
+REST-052,Gachibowli Kitchen #52,Hyderabad,Gachibowli,South Indian,14
+REST-053,Gachibowli Kitchen #53,Hyderabad,Gachibowli,South Indian,22
+REST-054,Gachibowli Kitchen #54,Hyderabad,Gachibowli,South Indian,18
+REST-055,Gachibowli Kitchen #55,Hyderabad,Gachibowli,Chinese,18
+REST-056,Jubilee Hills Kitchen #56,Hyderabad,Jubilee Hills,Biryani,22
+REST-057,Jubilee Hills Kitchen #57,Hyderabad,Jubilee Hills,Fast Food,16
+REST-058,Jubilee Hills Kitchen #58,Hyderabad,Jubilee Hills,Fast Food,18
+REST-059,Jubilee Hills Kitchen #59,Hyderabad,Jubilee Hills,North Indian,14
+REST-060,Jubilee Hills Kitchen #60,Hyderabad,Jubilee Hills,Biryani,14
+REST-061,Connaught Place Kitchen #61,Delhi,Connaught Place,Chinese,18
+REST-062,Connaught Place Kitchen #62,Delhi,Connaught Place,Fast Food,16
+REST-063,Connaught Place Kitchen #63,Delhi,Connaught Place,Pizza,18
+REST-064,Connaught Place Kitchen #64,Delhi,Connaught Place,North Indian,22
+REST-065,Connaught Place Kitchen #65,Delhi,Connaught Place,Fast Food,18
+REST-066,Saket Kitchen #66,Delhi,Saket,Fast Food,18
+REST-067,Saket Kitchen #67,Delhi,Saket,North Indian,18
+REST-068,Saket Kitchen #68,Delhi,Saket,South Indian,16
+REST-069,Saket Kitchen #69,Delhi,Saket,Fast Food,14
+REST-070,Saket Kitchen #70,Delhi,Saket,Chinese,16
+REST-071,Hauz Khas Kitchen #71,Delhi,Hauz Khas,Pizza,14
+REST-072,Hauz Khas Kitchen #72,Delhi,Hauz Khas,Biryani,16
+REST-073,Hauz Khas Kitchen #73,Delhi,Hauz Khas,Pizza,22
+REST-074,Hauz Khas Kitchen #74,Delhi,Hauz Khas,North Indian,14
+REST-075,Hauz Khas Kitchen #75,Delhi,Hauz Khas,South Indian,14
+REST-076,Dwarka Kitchen #76,Delhi,Dwarka,Pizza,16
+REST-077,Dwarka Kitchen #77,Delhi,Dwarka,Pizza,16
+REST-078,Dwarka Kitchen #78,Delhi,Dwarka,Chinese,18
+REST-079,Dwarka Kitchen #79,Delhi,Dwarka,North Indian,18
+REST-080,Dwarka Kitchen #80,Delhi,Dwarka,Fast Food,22

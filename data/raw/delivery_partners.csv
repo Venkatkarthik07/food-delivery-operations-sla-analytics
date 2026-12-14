@@ -1,0 +1,161 @@
+partner_id,city,vehicle_type,partner_rating,shift_type
+RDR-001,Bengaluru,Scooter,4.33,Peak-Part-Time
+RDR-002,Hyderabad,Bike,3.92,Full-Time
+RDR-003,Delhi,Scooter,4.38,Full-Time
+RDR-004,Mumbai,Scooter,4.06,Peak-Part-Time
+RDR-005,Bengaluru,Bike,4.3,Full-Time
+RDR-006,Hyderabad,Scooter,4.28,Full-Time
+RDR-007,Delhi,Bike,4.91,Peak-Part-Time
+RDR-008,Mumbai,Scooter,4.18,Peak-Part-Time
+RDR-009,Bengaluru,Scooter,4.65,Full-Time
+RDR-010,Hyderabad,Bike,4.0,Peak-Part-Time
+RDR-011,Delhi,Scooter,4.11,Full-Time
+RDR-012,Mumbai,Scooter,4.09,Peak-Part-Time
+RDR-013,Bengaluru,Scooter,4.66,Full-Time
+RDR-014,Hyderabad,Scooter,4.51,Full-Time
+RDR-015,Delhi,Bike,4.34,Full-Time
+RDR-016,Mumbai,Scooter,4.25,Full-Time
+RDR-017,Bengaluru,Bike,4.52,Full-Time
+RDR-018,Hyderabad,EV Scooter,4.51,Full-Time
+RDR-019,Delhi,Scooter,3.92,Peak-Part-Time
+RDR-020,Mumbai,Scooter,4.72,Full-Time
+RDR-021,Bengaluru,Scooter,4.42,Peak-Part-Time
+RDR-022,Hyderabad,Scooter,4.4,Full-Time
+RDR-023,Delhi,Bike,4.45,Full-Time
+RDR-024,Mumbai,Bike,4.77,Peak-Part-Time
+RDR-025,Bengaluru,Bike,4.48,Full-Time
+RDR-026,Hyderabad,Scooter,4.2,Peak-Part-Time
+RDR-027,Delhi,Scooter,4.71,Full-Time
+RDR-028,Mumbai,EV Scooter,4.14,Full-Time
+RDR-029,Bengaluru,Scooter,4.29,Peak-Part-Time
+RDR-030,Hyderabad,EV Scooter,4.23,Peak-Part-Time
+RDR-031,Delhi,Bike,4.44,Full-Time
+RDR-032,Mumbai,EV Scooter,4.07,Full-Time
+RDR-033,Bengaluru,Bike,4.94,Peak-Part-Time
+RDR-034,Hyderabad,Scooter,4.84,Peak-Part-Time
+RDR-035,Delhi,Scooter,4.23,Peak-Part-Time
+RDR-036,Mumbai,Scooter,4.29,Full-Time
+RDR-037,Bengaluru,Scooter,4.18,Peak-Part-Time
+RDR-038,Hyderabad,Bike,4.03,Peak-Part-Time
+RDR-039,Delhi,Bike,4.09,Full-Time
+RDR-040,Mumbai,EV Scooter,4.11,Full-Time
+RDR-041,Bengaluru,Scooter,4.92,Full-Time
+RDR-042,Hyderabad,Bike,3.91,Full-Time
+RDR-043,Delhi,Bike,4.61,Full-Time
+RDR-044,Mumbai,Scooter,4.63,Full-Time
+RDR-045,Bengaluru,Bike,4.74,Peak-Part-Time
+RDR-046,Hyderabad,Scooter,4.04,Full-Time
+RDR-047,Delhi,EV Scooter,4.32,Full-Time
+RDR-048,Mumbai,Scooter,4.6,Peak-Part-Time
+RDR-049,Bengaluru,Bike,4.87,Full-Time
+RDR-050,Hyderabad,Scooter,4.57,Full-Time
+RDR-051,Delhi,Bike,4.34,Peak-Part-Time
+RDR-052,Mumbai,Scooter,4.88,Peak-Part-Time
+RDR-053,Bengaluru,Scooter,4.72,Full-Time
+RDR-054,Hyderabad,Bike,4.77,Peak-Part-Time
+RDR-055,Delhi,Bike,4.46,Full-Time
+RDR-056,Mumbai,EV Scooter,4.53,Full-Time
+RDR-057,Bengaluru,Bike,4.35,Peak-Part-Time
+RDR-058,Hyderabad,EV Scooter,4.38,Full-Time
+RDR-059,Delhi,Bike,4.68,Peak-Part-Time
+RDR-060,Mumbai,Bike,3.97,Full-Time
+RDR-061,Bengaluru,Bike,4.77,Full-Time
+RDR-062,Hyderabad,Bike,4.87,Full-Time
+RDR-063,Delhi,Bike,4.06,Full-Time
+RDR-064,Mumbai,Bike,3.96,Full-Time
+RDR-065,Bengaluru,Bike,4.52,Peak-Part-Time
+RDR-066,Hyderabad,Bike,4.23,Full-Time
+RDR-067,Delhi,EV Scooter,4.79,Full-Time
+RDR-068,Mumbai,Bike,4.15,Full-Time
+RDR-069,Bengaluru,Scooter,4.34,Full-Time
+RDR-070,Hyderabad,Bike,4.45,Full-Time
+RDR-071,Delhi,EV Scooter,3.95,Peak-Part-Time
+RDR-072,Mumbai,Bike,4.79,Peak-Part-Time
+RDR-073,Bengaluru,EV Scooter,4.74,Peak-Part-Time
+RDR-074,Hyderabad,Scooter,4.72,Full-Time
+RDR-075,Delhi,Scooter,4.44,Peak-Part-Time
+RDR-076,Mumbai,Scooter,4.3,Full-Time
+RDR-077,Bengaluru,Bike,4.05,Full-Time
+RDR-078,Hyderabad,Bike,4.14,Full-Time
+RDR-079,Delhi,Bike,4.24,Full-Time
+RDR-080,Mumbai,Scooter,4.21,Peak-Part-Time
+RDR-081,Bengaluru,EV Scooter,4.4,Full-Time
+RDR-082,Hyderabad,Scooter,4.79,Peak-Part-Time
+RDR-083,Delhi,EV Scooter,4.46,Full-Time
+RDR-084,Mumbai,Bike,4.67,Full-Time
+RDR-085,Bengaluru,Scooter,4.8,Full-Time
+RDR-086,Hyderabad,Scooter,4.0,Peak-Part-Time
+RDR-087,Delhi,Bike,4.88,Full-Time
+RDR-088,Mumbai,EV Scooter,4.74,Full-Time
+RDR-089,Bengaluru,Scooter,4.73,Peak-Part-Time
+RDR-090,Hyderabad,Bike,4.52,Full-Time
+RDR-091,Delhi,Scooter,4.08,Full-Time
+RDR-092,Mumbai,Scooter,4.39,Full-Time
+RDR-093,Bengaluru,Scooter,4.74,Full-Time
+RDR-094,Hyderabad,Scooter,4.88,Full-Time
+RDR-095,Delhi,Bike,3.99,Peak-Part-Time
+RDR-096,Mumbai,Bike,4.71,Peak-Part-Time
+RDR-097,Bengaluru,Bike,4.84,Peak-Part-Time
+RDR-098,Hyderabad,Bike,4.28,Full-Time
+RDR-099,Delhi,Bike,4.06,Peak-Part-Time
+RDR-100,Mumbai,Bike,4.3,Peak-Part-Time
+RDR-101,Bengaluru,Scooter,4.88,Peak-Part-Time
+RDR-102,Hyderabad,Scooter,4.3,Peak-Part-Time
+RDR-103,Delhi,Scooter,4.9,Full-Time
+RDR-104,Mumbai,EV Scooter,4.57,Full-Time
+RDR-105,Bengaluru,Scooter,4.62,Full-Time
+RDR-106,Hyderabad,Scooter,4.77,Full-Time
+RDR-107,Delhi,Scooter,4.36,Full-Time
+RDR-108,Mumbai,EV Scooter,4.72,Full-Time
+RDR-109,Bengaluru,EV Scooter,4.82,Full-Time
+RDR-110,Hyderabad,EV Scooter,4.01,Peak-Part-Time
+RDR-111,Delhi,Scooter,4.58,Full-Time
+RDR-112,Mumbai,EV Scooter,3.93,Full-Time
+RDR-113,Bengaluru,Bike,4.72,Full-Time
+RDR-114,Hyderabad,EV Scooter,4.59,Full-Time
+RDR-115,Delhi,Bike,3.95,Full-Time
+RDR-116,Mumbai,EV Scooter,4.15,Peak-Part-Time
+RDR-117,Bengaluru,Bike,4.74,Peak-Part-Time
+RDR-118,Hyderabad,Scooter,4.63,Peak-Part-Time
+RDR-119,Delhi,Bike,4.11,Full-Time
+RDR-120,Mumbai,Scooter,4.68,Full-Time
+RDR-121,Bengaluru,EV Scooter,4.06,Peak-Part-Time
+RDR-122,Hyderabad,Bike,4.18,Peak-Part-Time
+RDR-123,Delhi,EV Scooter,4.54,Full-Time
+RDR-124,Mumbai,Scooter,3.94,Peak-Part-Time
+RDR-125,Bengaluru,Scooter,4.08,Full-Time
+RDR-126,Hyderabad,Bike,4.93,Full-Time
+RDR-127,Delhi,Scooter,4.57,Full-Time
+RDR-128,Mumbai,Bike,4.89,Full-Time
+RDR-129,Bengaluru,Scooter,4.63,Full-Time
+RDR-130,Hyderabad,EV Scooter,4.06,Full-Time
+RDR-131,Delhi,Bike,4.4,Full-Time
+RDR-132,Mumbai,Bike,4.19,Full-Time
+RDR-133,Bengaluru,Bike,4.54,Full-Time
+RDR-134,Hyderabad,Bike,4.33,Full-Time
+RDR-135,Delhi,Scooter,4.23,Full-Time
+RDR-136,Mumbai,Bike,4.4,Full-Time
+RDR-137,Bengaluru,Scooter,4.49,Peak-Part-Time
+RDR-138,Hyderabad,Scooter,4.59,Full-Time
+RDR-139,Delhi,Scooter,4.48,Full-Time
+RDR-140,Mumbai,Scooter,4.28,Full-Time
+RDR-141,Bengaluru,Scooter,4.83,Peak-Part-Time
+RDR-142,Hyderabad,Scooter,4.45,Peak-Part-Time
+RDR-143,Delhi,Bike,4.78,Full-Time
+RDR-144,Mumbai,Bike,3.98,Peak-Part-Time
+RDR-145,Bengaluru,Bike,4.19,Full-Time
+RDR-146,Hyderabad,Bike,4.23,Peak-Part-Time
+RDR-147,Delhi,Bike,4.77,Peak-Part-Time
+RDR-148,Mumbai,Bike,4.06,Full-Time
+RDR-149,Bengaluru,Bike,4.28,Peak-Part-Time
+RDR-150,Hyderabad,EV Scooter,4.71,Full-Time
+RDR-151,Delhi,Scooter,4.64,Full-Time
+RDR-152,Mumbai,Scooter,3.91,Full-Time
+RDR-153,Bengaluru,Scooter,4.07,Full-Time
+RDR-154,Hyderabad,EV Scooter,4.94,Full-Time
+RDR-155,Delhi,EV Scooter,4.94,Full-Time
+RDR-156,Mumbai,Bike,4.31,Full-Time
+RDR-157,Bengaluru,Scooter,4.36,Full-Time
+RDR-158,Hyderabad,Bike,4.09,Peak-Part-Time
+RDR-159,Delhi,Bike,4.14,Full-Time
+RDR-160,Mumbai,Scooter,4.52,Full-Time

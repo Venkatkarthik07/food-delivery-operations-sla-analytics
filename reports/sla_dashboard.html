@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Delivery Operations &amp; SLA Analytics</title>
+  <style>
+    body { font-family: 'Segoe UI', system-ui, sans-serif; background: #0f172a; color: #e2e8f0; margin: 0; padding: 24px; }
+    .container { max-width: 1180px; margin: 0 auto; }
+    h1 { margin-bottom: 6px; }
+    .subtitle { color: #94a3b8; margin-bottom: 24px; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-bottom: 24px; }
+    .kpi-card { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 16px; }
+    .kpi-label { font-size: 0.8rem; color: #94a3b8; text-transform: uppercase; }
+    .kpi-value { font-size: 1.55rem; font-weight: 700; margin-top: 6px; color: #38bdf8; }
+    .panel { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 20px; margin-bottom: 24px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 0.9rem; }
+    th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid #334155; }
+    th { color: #94a3b8; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Food Delivery Operations &amp; SLA Analytics</h1>
+    <p class="subtitle">Multi-city kitchen prep, rider dispatch efficiency, and on-time SLA compliance</p>
+
+    <div class="kpi-grid">
+      <div class="kpi-card"><div class="kpi-label">Total Orders</div><div class="kpi-value">3,500</div></div>
+      <div class="kpi-card"><div class="kpi-label">Fulfillment Rate</div><div class="kpi-value">92.0%</div></div>
+      <div class="kpi-card"><div class="kpi-label">Cancellation Rate</div><div class="kpi-value">8.0%</div></div>
+      <div class="kpi-card"><div class="kpi-label">Avg Delivery Time</div><div class="kpi-value">45.55 min</div></div>
+      <div class="kpi-card"><div class="kpi-label">SLA Compliance</div><div class="kpi-value">26.77%</div></div>
+      <div class="kpi-card"><div class="kpi-label">Peak-Hour Demand</div><div class="kpi-value">59.17%</div></div>
+    </div>
+
+    <div class="panel">
+      <h2>City &amp; Zone SLA Drill-Through (Sorted by Lowest SLA)</h2>
+      <table id="zone-table">
+        <thead>
+          <tr><th>City</th><th>Zone</th><th>Orders</th><th>Fulfillment</th><th>Avg Prep</th><th>Avg Dispatch</th><th>Avg Delivery</th><th>SLA %</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div class="panel">
+      <h2>Peak-Hour Zone Demand Windows</h2>
+      <table id="peak-table">
+        <thead>
+          <tr><th>City</th><th>Demand Window</th><th>Orders</th><th>Cancellation Rate</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+  <script>
+    const zones = [{"city": "Bengaluru", "delivery_zone": "Koramangala", "total_orders": 237, "fulfillment_rate_pct": 91.14, "cancellation_rate_pct": 8.86, "avg_prep_mins": 26.06, "avg_dispatch_mins": 8.38, "avg_delivery_mins": 50.63, "sla_compliance_pct": 7.87}, {"city": "Mumbai", "delivery_zone": "Bandra", "total_orders": 215, "fulfillment_rate_pct": 93.02, "cancellation_rate_pct": 6.98, "avg_prep_mins": 24.25, "avg_dispatch_mins": 8.69, "avg_delivery_mins": 49.09, "sla_compliance_pct": 13.5}, {"city": "Mumbai", "delivery_zone": "Lower Parel", "total_orders": 237, "fulfillment_rate_pct": 94.94, "cancellation_rate_pct": 5.06, "avg_prep_mins": 23.77, "avg_dispatch_mins": 8.58, "avg_delivery_mins": 48.63, "sla_compliance_pct": 14.67}, {"city": "Mumbai", "delivery_zone": "Andheri", "total_orders": 232, "fulfillment_rate_pct": 91.81, "cancellation_rate_pct": 8.19, "avg_prep_mins": 23.48, "avg_dispatch_mins": 8.02, "avg_delivery_mins": 47.48, "sla_compliance_pct": 18.78}, {"city": "Bengaluru", "delivery_zone": "Whitefield", "total_orders": 228, "fulfillment_rate_pct": 89.91, "cancellation_rate_pct": 10.09, "avg_prep_mins": 22.58, "avg_dispatch_mins": 9.2, "avg_delivery_mins": 47.8, "sla_compliance_pct": 19.51}, {"city": "Mumbai", "delivery_zone": "Powai", "total_orders": 225, "fulfillment_rate_pct": 92.44, "cancellation_rate_pct": 7.56, "avg_prep_mins": 21.46, "avg_dispatch_mins": 8.42, "avg_delivery_mins": 45.96, "sla_compliance_pct": 24.04}, {"city": "Bengaluru", "delivery_zone": "Indiranagar", "total_orders": 223, "fulfillment_rate_pct": 95.52, "cancellation_rate_pct": 4.48, "avg_prep_mins": 20.45, "avg_dispatch_mins": 8.68, "avg_delivery_mins": 45.35, "sla_compliance_pct": 25.82}, {"city": "Bengaluru", "delivery_zone": "HSR Layout", "total_orders": 227, "fulfillment_rate_pct": 91.63, "cancellation_rate_pct": 8.37, "avg_prep_mins": 19.62, "avg_dispatch_mins": 9.29, "avg_delivery_mins": 45.15, "sla_compliance_pct": 28.37}, {"city": "Hyderabad", "delivery_zone": "Madhapur", "total_orders": 197, "fulfillment_rate_pct": 93.91, "cancellation_rate_pct": 6.09, "avg_prep_mins": 23.15, "avg_dispatch_mins": 8.25, "avg_delivery_mins": 44.73, "sla_compliance_pct": 29.19}, {"city": "Hyderabad", "delivery_zone": "Gachibowli", "total_orders": 220, "fulfillment_rate_pct": 88.64, "cancellation_rate_pct": 11.36, "avg_prep_mins": 21.81, "avg_dispatch_mins": 8.71, "avg_delivery_mins": 43.8, "sla_compliance_pct": 29.74}, {"city": "Hyderabad", "delivery_zone": "Banjara Hills", "total_orders": 233, "fulfillment_rate_pct": 94.42, "cancellation_rate_pct": 5.58, "avg_prep_mins": 21.82, "avg_dispatch_mins": 8.5, "avg_delivery_mins": 44.13, "sla_compliance_pct": 32.73}, {"city": "Delhi", "delivery_zone": "Dwarka", "total_orders": 177, "fulfillment_rate_pct": 90.4, "cancellation_rate_pct": 9.6, "avg_prep_mins": 22.14, "avg_dispatch_mins": 9.03, "avg_delivery_mins": 43.99, "sla_compliance_pct": 33.12}, {"city": "Delhi", "delivery_zone": "Connaught Place", "total_orders": 221, "fulfillment_rate_pct": 88.69, "cancellation_rate_pct": 11.31, "avg_prep_mins": 22.3, "avg_dispatch_mins": 8.22, "avg_delivery_mins": 43.61, "sla_compliance_pct": 35.2}, {"city": "Hyderabad", "delivery_zone": "Jubilee Hills", "total_orders": 221, "fulfillment_rate_pct": 91.4, "cancellation_rate_pct": 8.6, "avg_prep_mins": 21.05, "avg_dispatch_mins": 8.19, "avg_delivery_mins": 42.42, "sla_compliance_pct": 39.6}, {"city": "Delhi", "delivery_zone": "Hauz Khas", "total_orders": 202, "fulfillment_rate_pct": 90.1, "cancellation_rate_pct": 9.9, "avg_prep_mins": 20.73, "avg_dispatch_mins": 8.59, "avg_delivery_mins": 42.38, "sla_compliance_pct": 40.11}, {"city": "Delhi", "delivery_zone": "Saket", "total_orders": 205, "fulfillment_rate_pct": 93.66, "cancellation_rate_pct": 6.34, "avg_prep_mins": 20.55, "avg_dispatch_mins": 8.37, "avg_delivery_mins": 41.88, "sla_compliance_pct": 42.71}];
+    const peaks = [{"city": "Bengaluru", "demand_window": "Off-Peak", "orders": 348, "cancellation_rate_pct": 5.75}, {"city": "Bengaluru", "demand_window": "Lunch Peak", "orders": 294, "cancellation_rate_pct": 8.5}, {"city": "Bengaluru", "demand_window": "Dinner Peak", "orders": 273, "cancellation_rate_pct": 10.26}, {"city": "Delhi", "demand_window": "Off-Peak", "orders": 330, "cancellation_rate_pct": 5.45}, {"city": "Delhi", "demand_window": "Lunch Peak", "orders": 260, "cancellation_rate_pct": 10.77}, {"city": "Delhi", "demand_window": "Dinner Peak", "orders": 215, "cancellation_rate_pct": 13.49}, {"city": "Hyderabad", "demand_window": "Off-Peak", "orders": 368, "cancellation_rate_pct": 4.62}, {"city": "Hyderabad", "demand_window": "Dinner Peak", "orders": 256, "cancellation_rate_pct": 7.81}, {"city": "Hyderabad", "demand_window": "Lunch Peak", "orders": 247, "cancellation_rate_pct": 12.96}, {"city": "Mumbai", "demand_window": "Off-Peak", "orders": 383, "cancellation_rate_pct": 4.44}, {"city": "Mumbai", "demand_window": "Lunch Peak", "orders": 266, "cancellation_rate_pct": 8.65}, {"city": "Mumbai", "demand_window": "Dinner Peak", "orders": 260, "cancellation_rate_pct": 8.85}];
+
+    const zoneBody = document.querySelector("#zone-table tbody");
+    zones.forEach(r => {
+      zoneBody.innerHTML += `<tr>
+        <td>${r.city}</td><td>${r.delivery_zone}</td><td>${r.total_orders}</td>
+        <td>${r.fulfillment_rate_pct}%</td><td>${r.avg_prep_mins}m</td>
+        <td>${r.avg_dispatch_mins}m</td><td>${r.avg_delivery_mins}m</td><td>${r.sla_compliance_pct}%</td>
+      </tr>`;
+    });
+
+    const peakBody = document.querySelector("#peak-table tbody");
+    peaks.forEach(r => {
+      peakBody.innerHTML += `<tr>
+        <td>${r.city}</td><td>${r.demand_window}</td><td>${r.orders}</td><td>${r.cancellation_rate_pct}%</td>
+      </tr>`;
+    });
+  </script>
+</body>
+</html>
