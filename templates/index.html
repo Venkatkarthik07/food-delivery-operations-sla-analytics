@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Delivery Operations &amp; SLA Analytics</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div>
+        <h1>Food Delivery Operations &amp; SLA Analytics</h1>
+        <p>Multi-city kitchen prep, rider dispatch efficiency, peak-hour demand, and SLA drill-through</p>
+      </div>
+      <button id="reset-filters" type="button" class="btn-reset">Reset Filters</button>
+    </header>
+
+    <section class="slicers-bar card">
+      <label>City
+        <select id="filter-city">
+          {% for opt in slicers.cities %}<option value="{{ opt }}">{{ opt }}</option>{% endfor %}
+        </select>
+      </label>
+      <label>Delivery Zone
+        <select id="filter-zone">
+          {% for opt in slicers.zones %}<option value="{{ opt }}">{{ opt }}</option>{% endfor %}
+        </select>
+      </label>
+      <label>Demand Window
+        <select id="filter-window">
+          {% for opt in slicers.demand_windows %}<option value="{{ opt }}">{{ opt }}</option>{% endfor %}
+        </select>
+      </label>
+      <label>Cuisine
+        <select id="filter-cuisine">
+          {% for opt in slicers.cuisines %}<option value="{{ opt }}">{{ opt }}</option>{% endfor %}
+        </select>
+      </label>
+      <label>Vehicle Type
+        <select id="filter-vehicle">
+          {% for opt in slicers.vehicles %}<option value="{{ opt }}">{{ opt }}</option>{% endfor %}
+        </select>
+      </label>
+    </section>
+
+    <section class="kpi-grid">
+      <div class="kpi-card"><span class="kpi-label">Total Orders</span><strong id="kpi-orders" class="kpi-value">-</strong></div>
+      <div class="kpi-card"><span class="kpi-label">Fulfillment Rate</span><strong id="kpi-fulfill" class="kpi-value">-</strong></div>
+      <div class="kpi-card"><span class="kpi-label">Cancellation Rate</span><strong id="kpi-cancel" class="kpi-value">-</strong></div>
+      <div class="kpi-card"><span class="kpi-label">Avg Delivery Time</span><strong id="kpi-delivery" class="kpi-value">-</strong></div>
+      <div class="kpi-card"><span class="kpi-label">SLA Compliance</span><strong id="kpi-sla" class="kpi-value">-</strong></div>
+      <div class="kpi-card"><span class="kpi-label">Peak-Hour Share</span><strong id="kpi-peak" class="kpi-value">-</strong></div>
+    </section>
+
+    <section class="grid-two">
+      <article class="card">
+        <h2>Operational Bottleneck Breakdown</h2>
+        <div id="bottleneck-bars" class="bar-list"></div>
+      </article>
+      <article class="card">
+        <h2>Hourly Order Demand &amp; Dispatch Time</h2>
+        <div id="hourly-bars" class="hourly-grid"></div>
+      </article>
+    </section>
+
+    <section class="card">
+      <h2>City &amp; Zone SLA Drill-Through (Sorted by Lowest SLA Compliance)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>City</th><th>Zone</th><th>Orders</th><th>Fulfillment</th><th>Avg Prep</th><th>Avg Dispatch</th><th>Avg Delivery</th><th>SLA %</th></tr>
+          </thead>
+          <tbody id="zone-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    window.CITY_ZONES = {{ slicers.city_zones | tojson }};
+  </script>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

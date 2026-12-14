@@ -26,6 +26,7 @@ Delivery delays usually split between kitchen prep bottlenecks and peak-hour rid
 | Peak-Hour Demand Share (Lunch & Dinner) | 59.17% |
 
 ## Files & Components
+- `app.py` — interactive Flask dashboard (`http://127.0.0.1:5002`) with live city, zone, demand window, cuisine, and vehicle slicers
 - `data/generate_delivery_data.py` — generates multi-city `orders_raw.csv`, `restaurants.csv`, and `delivery_partners.csv`
 - `src/sla_pipeline.py` — normalizes city names (`Bangalore` → `Bengaluru`, `New Delhi` → `Delhi`), deduplicates orders, joins restaurant & rider tables, flags bottleneck stages (`Kitchen Prep Delay`, `Rider Dispatch Delay`, `On-Track`), and outputs cleaned CSV, Excel workbook, and HTML summary
 - `sql/delivery_sla_queries.sql` — MySQL DDL and views (`v_delivery_executive_kpis`, `v_city_zone_sla_summary`, `v_peak_hour_zone_demand`)
@@ -38,9 +39,10 @@ pip install -r requirements.txt
 python -m data.generate_delivery_data
 python -m src.sla_pipeline
 python -m unittest discover -s tests -v
+python app.py
 ```
 
-Open `reports/sla_dashboard.html` in a browser to inspect zone-level SLA compliance and peak-hour demand windows, or import `data/processed/delivery_sla_cleaned.csv` into Power BI Desktop.
+Open `http://127.0.0.1:5002` in your browser for the interactive SLA web dashboard, open `reports/sla_dashboard.html` for the static snapshot, or import `data/processed/delivery_sla_cleaned.csv` into Power BI Desktop.
 
 ## Author
 **Kasamsetty Venkata Karthik** — [GitHub](https://github.com/Venkatkarthik07) · venkatakarthik.6304@gmail.com
